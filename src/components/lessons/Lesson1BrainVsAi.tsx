@@ -45,7 +45,7 @@ export const Lesson1BrainVsAi: React.FC<Lesson1Props> = ({
 
         {/* Instrução direta */}
         <div className="mt-6 text-slate-700 leading-relaxed text-base sm:text-lg">
-          Hoje você vai jogar o <strong>Radar Cognitivo</strong> e decidir se cada cenário é <strong>esforço cognitivo</strong> ou <strong>dependência cognitiva</strong>.
+          Hoje você vai fazer a atividade mão na massa do <strong>Radar Cognitivo</strong> e decidir se cada cenário é <strong>esforço cognitivo</strong> ou <strong>dependência cognitiva</strong>.
         </div>
 
         {/* Botão de Ação Principal: Jogar Radar Cognitivo */}
@@ -55,10 +55,10 @@ export const Lesson1BrainVsAi: React.FC<Lesson1Props> = ({
           </div>
 
           <h3 className="text-xl font-bold text-slate-900 mb-2">
-            Jogo Radar Cognitivo
+             Radar Cognitivo
           </h3>
           <p className="text-sm text-slate-600 max-w-md mb-6">
-            Abra o jogo em uma nova aba, experimente os cenários e decida se cada situação representa esforço cognitivo ou dependência cognitiva.
+            Abra a atividade clicando no botão abaixo e experimente os cenários e decida se cada situação representa esforço cognitivo ou dependência cognitiva.
           </p>
 
           <a
@@ -67,7 +67,7 @@ export const Lesson1BrainVsAi: React.FC<Lesson1Props> = ({
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-sky-600 hover:bg-sky-700 text-white font-semibold text-base rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer transform hover:-translate-y-0.5"
           >
-            <span>Jogar Radar Cognitivo</span>
+            <span> Radar Cognitivo</span>
             <ExternalLink className="w-5 h-5" />
           </a>
         </div>
